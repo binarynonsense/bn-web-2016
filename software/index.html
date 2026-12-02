@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <title>Software | Binary Nonsense | Website of Álvaro García</title>
 
@@ -68,134 +68,181 @@
               </p>
               <ul style="margin-left: 10px; padding-left: 10px">
                 <li>
-                  Compatible file formats:
-                  <ul>
-                    <li>Comic books: cbz, cbr, cb7, pdf & epub</li>
+                  Compatible file formats<sup>[1]</sup>:
+                  <ul dir="auto">
+                    <li>Comic books: CBZ, CBR, CB7, PDF and EPUB</li>
+                    <li>Image files: JPG, PNG, WebP and AVIF</li>
+                    <li>Ebooks: PDF, FB2, MOBI 7<sup>[4]</sup> and EPUB</li>
                   </ul>
-                  <ul>
-                    <li>Image files: jpg, png, webp & avif</li>
-                    <li>Ebooks: pdf & epub</li>
-                  </ul>
-                  Including password protected pdf, cbz (AES encryption not
-                  supported), cb7 and cbr files.
+                </li>
+                <li>
+                  &#x27;Single page&#x27;, &#x27;double page&#x27; and
+                  &#x27;double page (center first page)&#x27; page modes
+                </li>
+                <li>
+                  &#x27;Fit to width&#x27;, &#x27;fit to height&#x27;, &#x27;fit
+                  to both&#x27; and a customizable &#x27;scale to height&#x27;
+                  page views
+                </li>
+                <li>Page rotation</li>
+                <li>
+                  Automatically restores the previous session&#x27;s last opened
+                  book and page, and remembers the last books&#x27; page
+                  positions.
                 </li>
               </ul>
               <details>
                 <summary style="cursor: pointer">more...</summary>
                 <ul style="margin-left: 10px; padding-left: 10px">
-                  <li>Windowed (simple UI) and full-screen (no UI) modes.</li>
+                  <!--  -->
                   <li>
-                    &#x27;Fit to width&#x27;, &#x27;fit to height&#x27; and a
-                    customizable &#x27;scale to height&#x27; page views.
-                  </li>
-                  <li>Page rotation.</li>
-                  <li>
-                    UI available in:
-                    <ul>
-                      <li>English</li>
-                      <li>Spanish</li>
-                      <li>Russian</li>
-                      <li>German</li>
+                    Home screen:
+                    <ul dir="auto">
+                      <li>
+                        Display, organize and quickly open comic book files and
+                        folders using the default &#x27;favorites&#x27; and
+                        &#x27;recent&#x27; lists, allowing the creation of
+                        custom additional ones.
+                      </li>
                     </ul>
                   </li>
                   <li>
-                    Automatically restores the previous session&#x27;s last
-                    opened book and page, and remembers the last books&#x27;
-                    page positions.
-                  </li>
-                  <li>
-                    Portable mode (by creating a file named
-                    <em>portable.txt</em> in the same folder as the executable).
-                  </li>
-                  <li>
-                    Integrated audio player:<br />
-                    <ul>
-                      <li>supports .mp3, .ogg, .wav, .m3u and .m3u8 files.</li>
+                    Metadata editor:
+                    <ul dir="auto">
+                      <li>
+                        View the metadata in PDF and EPUB files or stored in
+                        ComicInfo.xml files inside CBR, CBZ and CB7 comic books.
+                      </li>
+                      <li>
+                        Create and/or modify the metadata in PDF and EPUB files
+                        or stored in ComicInfo.xml files inside unencrypted
+                        CBR<sup>[3]</sup>, CBZ and CB7 comic books.
+                      </li>
+                      <li>
+                        Search for and import comic book metadata from Comic
+                        Vine (a
+                        <a
+                          href="https://comicvine.gamespot.com/api/"
+                          rel="nofollow noopener"
+                          referrerpolicy="origin"
+                          >Comic Vine API key</a
+                        >
+                        is required).
+                      </li>
                     </ul>
-                    <ul>
-                      <li>can export playlists to .m3u files.</li>
+                  </li>
+                  <li>
+                    Server browser:
+                    <ul dir="auto">
+                      <li>
+                        Connect to, browse and open comic books from Komga and
+                        Kavita media servers.
+                      </li>
                     </ul>
                   </li>
                   <li>
-                    Tools:
-                    <ul>
+                    Integrated media player:
+                    <ul dir="auto">
+                      <li>Audio: MP3, Ogg, WAV, M3U and M3U8 files</li>
+                      <li>
+                        Video: web-compatible codecs and formats (MP4, WebM...)
+                        and SRT subtitle files
+                      </li>
+                      <li>Can export playlists to M3U files.</li>
+                      <li>
+                        More formats, codecs and features are supported if
+                        FFmpeg is
+                        <a
+                          href="https://github.com/binarynonsense/comic-book-reader/wiki/Third%E2%80%90Party-Executables-(rar,-ffmpeg...)"
+                          rel="nofollow noopener"
+                          referrerpolicy="origin"
+                          >available</a
+                        >.
+                      </li>
+                      <li>
+                        Can be launched in
+                        <a
+                          href="https://github.com/binarynonsense/comic-book-reader/wiki/Media-Player:-Launch-in-Stand-Alone-Mode"
+                          rel="nofollow noopener"
+                          referrerpolicy="origin"
+                          >stand-alone mode</a
+                        >.
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    Tools<sup>[5]</sup>:
+                    <ul dir="auto">
                       <li>
                         Convert/Resize:
-                        <ul>
+                        <ul dir="auto">
                           <li>
-                            comic books (cbr, cbz, cb7, pdf or epub to cbz, cb7,
-                            pdf or epub).
+                            Comic books and ebooks (CBR, CBZ, CB7, FB2, MOBI
+                            7<sup>[4]</sup>, PDF or EPUB) to comic books
+                            (CBR<sup>[3</sup>, CBZ, CB7, PDF or
+                            EPUB<sup>[2]</sup>).
                           </li>
-                          <li>images (jpg, png, avif or webp).</li>
+                          <li>Images (JPG, PNG, AVIF or WebP).</li>
                         </ul>
                       </li>
                       <li>
                         Create:
-                        <ul>
+                        <ul dir="auto">
                           <li>
-                            a comic book (cbz, cb7, pdf or epub) from a list of
-                            image files.
+                            A comic book (CBR<sup>[3]</sup>, CBZ, CB7, PDF or
+                            EPUB<sup>[2]</sup>) from a list of image files,
+                            ebooks and/or comic books.
                           </li>
-                          <li>a QR code image from text.</li>
+                          <li>A QR code image from text.</li>
                         </ul>
                       </li>
                       <li>
                         Extract:
-                        <ul>
+                        <ul dir="auto">
+                          <li>Comic book pages (to JPG, PNG, AVIF or WebP).</li>
                           <li>
-                            comic book pages (to jpg, png, avif or webp). <br />
+                            Text (OCR) from a comic book page or image file.
                           </li>
                           <li>
-                            text (OCR) from a comic book page or image file.
-                          </li>
-                          <li>
-                            a QR code&#x27;s text from a comic book page or
+                            A QR code&#x27;s text from a comic book page or
                             image file.
                           </li>
                           <li>
-                            a color palette from a comic book page or image
-                            file.
-                            <ul>
-                              <li>
-                                can be exported to a .gpl or .aco palette file.
-                              </li>
-                            </ul>
+                            A color palette from a comic book page or image file
+                            (can be exported to a GPL or ACO palette file).
                           </li>
                         </ul>
                       </li>
-                    </ul>
-                    <ul>
+                      <li>
+                        Search and/or open:
+                        <ul dir="auto">
+                          <li>
+                            Books/comics from Internet Archive Books, Project
+                            Gutenberg, xkcd Webcomics and Comic Book Plus.
+                          </li>
+                          <li>Audiobooks from Librivox AudioBooks.</li>
+                          <li>Dictionary terms from Wiktionary Dictionary.</li>
+                          <li>Radio station streams from radio-browser.</li>
+                          <li>RSS feeds from podcasts and websites.</li>
+                        </ul>
+                      </li>
+                      <li>
+                        Art:
+                        <ul dir="auto">
+                          <li>Comic book page and thumbnails template maker</li>
+                          <li>Color palette extractor</li>
+                        </ul>
+                      </li>
                       <li>
                         Other:
-                        <ul>
-                          <li>
-                            search and open books/comics from:
-                            <ul>
-                              <li>Digital Comics Museum.</li>
-                              <li>Internet Archive Books.</li>
-                              <li>Project Gutenberg.&nbsp;</li>
-                              <li>
-                                xkcd Webcomics.
-                                <br />
-                              </li>
-                            </ul>
-                          </li>
-                          <li>
-                            search and open audiobooks from:
-                            <ul>
-                              <li>Librivox AudioBooks.</li>
-                            </ul>
-                          </li>
-                          <li>
-                            search dictionary terms from:
-                            <ul>
-                              <li>Wiktionary Dictionary.</li>
-                            </ul>
-                          </li>
+                        <ul dir="auto">
+                          <li>RSS reader</li>
+                          <li>Internet Radio</li>
                         </ul>
                       </li>
                     </ul>
                   </li>
+                  <!--  -->
                 </ul>
               </details>
 
@@ -274,6 +321,120 @@
                     src="../imgs/screenshots/acbr_03.jpg"
                     style="width: 100%; cursor: pointer"
                     onclick="currentDiv(3, 1)"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="w3-row-padding w3-padding-16">
+            <div class="w3-col l6 m6 w3-margin-bottom">
+              <h3 class="w3-text-light-grey w3-left-align">
+                ADTE - Dialogue Tree Editor
+              </h3>
+              <p>
+                A dialogue tree editor for game development (Windows & Linux)..
+              </p>
+              <ul style="margin-left: 10px; padding-left: 10px">
+                <li>Windows &amp; Linux versions</li>
+                <li>Create projects to organize dialogues trees.</li>
+                <li>
+                  Create dialogue trees in a project using nodes and
+                  connections.
+                </li>
+                <li>
+                  Dialogue nodes: Show Text, Branch (Condition), Branch (Value),
+                  Show Choices, Choice Condition, Choice Text, Set Variable,
+                  Execute Action, Anchor and Go To Anchor
+                </li>
+                <li>
+                  Other nodes: Tree Label (to add purely visual labels to the
+                  tree to help organize it) and Custom Node (could be used to
+                  make other type of trees or add new ones to dialogues)
+                </li>
+                <li>
+                  Manage blackboards to define project and dialogue variables,
+                  actions, character names and anchor names you can reference by
+                  ID in the tree nodes.
+                </li>
+                <li>
+                  Export projects (project blackboard and dialogues) to json
+                  files a game can use to recreate and navigate the dialogue
+                  trees and for localization.
+                </li>
+                <li>Horizontal and vertical tree orientations</li>
+                <li>
+                  Customizable connection line styles (Bézier, 90° stepped,
+                  straight, and smart straight) with optional directional arrows
+                </li>
+                <li>Save a dialogue tree as an image file.</li>
+                <li>...</li>
+              </ul>
+
+              <p style="margin-top: 25px">
+                <a
+                  href="https://github.com/binarynonsense/dialogue-tree-editor/releases"
+                  target="_blank"
+                  class="w3-button w3-green w3-block linkbutton"
+                  ><i class="fa fa-download"></i>&nbsp;Download&nbsp;<i
+                    class="fas fa-external-link-alt w3-small"
+                    style="padding-bottom: 2px"
+                  ></i
+                ></a>
+              </p>
+              <p>
+                <a
+                  href="https://github.com/binarynonsense/dialogue-tree-editor"
+                  target="_blank"
+                  class="w3-button w3-green w3-block linkbutton"
+                  ><i class="fab fa-github"></i>&nbsp;Source Code&nbsp;<i
+                    class="fas fa-external-link-alt w3-small"
+                    style="padding-bottom: 2px"
+                  ></i
+                ></a>
+              </p>
+            </div>
+            <div
+              class="w3-col l6 m6 w3-margin-bottom w3-padding-large w3-margin-top"
+            >
+              <img
+                class="slidesSolitaire"
+                src="../imgs/screenshots/template_maker_01.jpg"
+                style="width: 100%"
+              />
+              <img
+                class="slidesSolitaire"
+                src="../imgs/screenshots/template_maker_02.jpg"
+                style="width: 100%; display: none"
+              />
+              <img
+                class="slidesSolitaire"
+                src="../imgs/screenshots/template_maker_03.jpg"
+                style="width: 100%; display: none"
+              />
+              <div class="w3-row-padding w3-section">
+                <div class="w3-col s4">
+                  <img
+                    class="slidesSolitaire w3-opacity w3-hover-opacity-off"
+                    src="../imgs/screenshots/adte_01.jpg"
+                    style="width: 100%; cursor: pointer"
+                    onclick="currentDiv(1, 2)"
+                  />
+                </div>
+                <div class="w3-col s4">
+                  <img
+                    class="slidesSolitaire w3-opacity w3-hover-opacity-off"
+                    src="../imgs/screenshots/adte_02.jpg"
+                    style="width: 100%; cursor: pointer"
+                    onclick="currentDiv(2, 2)"
+                  />
+                </div>
+                <div class="w3-col s4">
+                  <img
+                    class="slidesSolitaire w3-opacity w3-hover-opacity-off"
+                    src="../imgs/screenshots/adte_03.jpg"
+                    style="width: 100%; cursor: pointer"
+                    onclick="currentDiv(3, 2)"
                   />
                 </div>
               </div>
@@ -493,9 +654,10 @@
     <script>
       var slideIndex = [1, 1, 1];
       var slideId = ["slidesHandoru", "slidesEntropy", "slidesSolitaire"];
-      var dotId = ["dotsHandoru", "dotsEntropy", "dotsSolitaire"];
+      var dotId = ["dotsHandoru", "dotsEntropy", "slidesSolitaire"];
       showDivs(1, 0);
       showDivs(1, 1);
+      showDivs(1, 2);
 
       function currentDiv(n, no) {
         showDivs((slideIndex[no] = n), no);
